@@ -26,9 +26,8 @@ El objetivo es proporcionar insights sobre patrones de consumo energético, clas
 
 ```
 consumo_produccion_energia_apd/
-├── README.md                          # Este archivo
-├── readme.copilotmd                   # Notas adicionales
-├── datos_obtenidos/                   # Datos crudos en formato CSV
+├── README.md                          
+├── datos_obtenidos/                   # Datos en formato CSV
 │   ├── agua_caliente_consumo.csv
 │   ├── calefaccion_consumo.csv
 │   ├── CCAA_capital.csv
